@@ -1,0 +1,21 @@
+# Données : fournies par OpenClassrooms, non versionnées (voir README)
+mri_dataset_brain_cancer_oc/
+*.zip
+
+# Sorties régénérables par les notebooks (inventaire, figures, embeddings, modèles)
+outputs/
+
+# Python / Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Claude Code : réglages locaux
+.claude/settings.local.json
+
+# Système
+.DS_Store
+Thumbs.db
+desktop.ini
