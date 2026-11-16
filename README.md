@@ -11,6 +11,7 @@ Il s'agit de classer des IRM cérébrales (**normal / cancer**) à partir de seu
 | `01_exploration_donnees.ipynb` | Étape 1 : exploration, contrôle qualité, détection des doublons, inventaire |
 | `02_features.ipynb` | Étape 2 : split train/test du jeu fort, prétraitement, extraction des embeddings ResNet50 et ResNet18 (3 couches), évaluation des modèles et des couches |
 | `03_clustering.ipynb` | Étape 3 : ACP, t-SNE, K-Means, mélange gaussien et DBSCAN, ARI, contrôle du biais de luminosité, labels faibles |
+| `04_semi_supervise.ipynb` | Étape 4 : CNN ResNet18 (dernier bloc dégelé) entraîné sur les labels faibles puis sur le jeu fort, comparé au supervisé seul sur le même test, 5 graines, contrôle de luminosité |
 | `enonce.md` | Énoncé de la mission et des étapes |
 | `fiche-metriques-classification.md` | Fiche mémo sur les métriques (rappel, F2, matrice de confusion, ARI) |
 | `CLAUDE.md` | Contexte du projet pour Claude Code |
