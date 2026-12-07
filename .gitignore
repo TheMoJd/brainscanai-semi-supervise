@@ -12,6 +12,10 @@ __pycache__/
 .venv/
 venv/
 
+# Documents de travail locaux, hors dépôt public
+/enonce.md
+/CLAUDE.md
+
 # Claude Code : réglages locaux
 .claude/settings.local.json
 
